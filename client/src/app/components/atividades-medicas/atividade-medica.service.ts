@@ -4,7 +4,7 @@ import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 
 import { environment } from '../../../environments/environment';
-import { mapearRespostaApi, RespostaApiModel } from '../../util/mapear-resposta-api';
+import { mapearRespostaApi, RespostaApiModel } from '../../util/mapear-reposta-api';
 import {
   CadastrarAtividadeMedicaModel,
   CadastrarAtividadeMedicaResponseModel,
